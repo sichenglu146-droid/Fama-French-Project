@@ -1,0 +1,70 @@
+{
+  "ff3": {
+    "raw_start": "1926-07",
+    "raw_end": "2026-09",
+    "sample_months": 312,
+    "columns": [
+      "Mkt-RF",
+      "SMB",
+      "HML",
+      "RF"
+    ]
+  },
+  "ff5": {
+    "raw_start": "1963-07",
+    "raw_end": "2026-09",
+    "sample_months": 312,
+    "columns": [
+      "Mkt-RF",
+      "SMB",
+      "HML",
+      "RMW",
+      "CMA",
+      "RF"
+    ]
+  },
+  "momentum": {
+    "raw_start": "1927-01",
+    "raw_end": "2026-09",
+    "sample_months": 312,
+    "columns": [
+      "Mom"
+    ]
+  },
+  "industries": {
+    "raw_start": "1926-07",
+    "raw_end": "2026-09",
+    "sample_months": 312,
+    "columns": [
+      "NoDur",
+      "Durbl",
+      "Manuf",
+      "Enrgy",
+      "Chems",
+      "BusEq",
+      "Telcm",
+      "Utils",
+      "Shops",
+      "Hlth",
+      "Money",
+      "Other"
+    ]
+  },
+  "benchmark": {
+    "name": "SPY adjusted-close total-return proxy for S&P 500",
+    "sample_months": 312
+  },
+  "stage1_config": {
+    "start": "2000-01",
+    "end": "2025-12",
+    "warmup_start": "1998-01",
+    "oos_start": "2016-01",
+    "lookback": 11,
+    "signal_lag": 2,
+    "n_select": 3,
+    "cost_bps": 10,
+    "borrow_bps_annual": 50,
+    "rolling_window": 60,
+    "hac_lags": 6
+  }
+}
