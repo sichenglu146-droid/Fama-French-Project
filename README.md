@@ -2,7 +2,7 @@
 
 ## Description
 
-This Python project compares CAPM, Fama–French three-factor and five-factor models, and FF5 plus momentum on 12 U.S. industry portfolios from 2000 to 2025. It also backtests monthly long–short stock strategies based on momentum, low volatility, and a 50/50 combination of the two on 120 U.S. stocks from 2015 to 2025. It is intended for students learning factor regressions and portfolio backtesting.
+This Python project compares CAPM, Fama–French three-factor and five-factor models, and FF5 plus momentum on 12 U.S. industry portfolios from 2000 to 2025. It also backtests monthly long–short stock strategies based on momentum, low volatility, and a 50/50 combination of the two on 120 U.S. stocks from 2015 to 2025.
 
 ## Requirements
 
